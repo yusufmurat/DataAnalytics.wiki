@@ -12,5 +12,7 @@ This page is created to show the result of data collection and classification on
 ![HLN](https://avatars1.githubusercontent.com/u/5431729?v=4&s=200)
 
 ## Project Details
-Here is the data collection repository link:
-https://github.com/litpuvn/harvey-classifier
+#### Tweet collector 
+[https://github.com/litpuvn/tweet-collector](https://github.com/litpuvn/tweet-collector)
+#### Rescue KNN classifier
+[https://github.com/litpuvn/harvey-classifier](https://github.com/litpuvn/harvey-classifier)
